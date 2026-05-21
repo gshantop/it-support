@@ -1,0 +1,78 @@
+[20-Feb-2026 10:06:27 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined function close() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php on line 24
+[20-Feb-2026 10:13:42 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined function close() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php on line 24
+[24-Feb-2026 20:41:33 Europe/Riga] PHP Warning:  Undefined array key "" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php on line 42
+[24-Feb-2026 20:41:33 Europe/Riga] PHP Warning:  Trying to access array offset on value of type null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/pieteikumi.php on line 42
+[25-Feb-2026 14:03:38 Europe/Riga] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/mail.php on line 9
+[25-Feb-2026 14:03:38 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/mail.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/mail.php on line 9
+[02-Mar-2026 23:52:41 Europe/Riga] PHP Warning:  Array to string conversion in /home/grobina1/public_html/2023/cecotkins/it-support-7471/index.php on line 291
+[02-Mar-2026 23:55:46 Europe/Riga] PHP Warning:  Array to string conversion in /home/grobina1/public_html/2023/cecotkins/it-support-7471/index.php on line 291
+[02-Apr-2026 11:22:24 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:24 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:24 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:34 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:34 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:34 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:53 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:53 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:22:53 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:30 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:30 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:30 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:38 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:38 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:38 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:23:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:26:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:26:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:26:51 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 68
+[02-Apr-2026 11:33:19 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:33:19 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:33:19 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:33:54 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:33:54 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:33:54 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:34:04 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:34:04 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:34:04 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 80
+[02-Apr-2026 11:36:05 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 11:36:05 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 11:36:05 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 11:40:42 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 11:40:42 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 11:40:42 Europe/Riga] PHP Warning:  Undefined array key "aktualitates_id " in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 65
+[02-Apr-2026 12:43:23 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'grobina1_cecotkins.aktualitates' doesn't exist in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php:14
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php(14): mysqli_query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 14
+[02-Apr-2026 12:46:09 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'grobina1_cecotkins.aktualitates' doesn't exist in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php:14
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php(14): mysqli_query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 14
+[02-Apr-2026 13:40:54 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:02 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:24 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:26 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:27 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:28 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:28 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:29 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:41:29 Europe/Riga] PHP Parse error:  syntax error, unexpected token "=", expecting "]" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 7
+[02-Apr-2026 13:53:55 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 174
+[02-Apr-2026 13:54:25 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 176
+[02-Apr-2026 13:54:26 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 176
+[02-Apr-2026 13:54:26 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 176
+[02-Apr-2026 13:54:26 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 176
+[02-Apr-2026 13:54:26 Europe/Riga] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/aktualitates.php on line 176

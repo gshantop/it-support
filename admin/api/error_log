@@ -1,0 +1,170 @@
+[03-Mar-2026 15:41:05 Europe/Riga] PHP Warning:  require(db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:41:05 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:00 Europe/Riga] PHP Warning:  require(../database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:00 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required '../database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:27 Europe/Riga] PHP Warning:  require(db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:27 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:28 Europe/Riga] PHP Warning:  require(db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:28 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:28 Europe/Riga] PHP Warning:  require(db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:28 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:52 Europe/Riga] PHP Warning:  require(db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:42:52 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:43:26 Europe/Riga] PHP Warning:  require(.../database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:43:26 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required '.../database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 4
+[03-Mar-2026 15:43:42 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'grobina1_cecotkins.IT_pieteikumi' doesn't exist in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[03-Mar-2026 15:43:55 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'grobina1_cecotkins.IT_pieteikumi' doesn't exist in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[03-Mar-2026 15:45:11 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'pieteikums_id' in 'ORDER BY' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[03-Mar-2026 15:45:37 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'pieteikums_id' in 'ORDER BY' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[03-Mar-2026 15:45:37 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'pieteikums_id' in 'ORDER BY' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[03-Mar-2026 15:45:38 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'pieteikums_id' in 'ORDER BY' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:64
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(64): mysqli->query()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 64
+[04-Mar-2026 15:52:36 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'SET' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:123
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(123): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 123
+[04-Mar-2026 15:52:47 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'SET' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:123
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(123): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 123
+[04-Mar-2026 15:54:08 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'INSERT INTO' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:83
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(83): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 83
+[04-Mar-2026 15:54:42 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'SET' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:123
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(123): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 123
+[04-Mar-2026 15:55:09 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'INSERT INTO' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php:83
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php(83): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/pieteikumi-api.php on line 83
+[18-Mar-2026 13:48:09 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:48:18 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:48:35 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:48:43 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:49:16 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:50:03 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:50:06 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:56:13 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:56:20 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:56:23 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 13:56:26 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 14:03:43 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 14:03:47 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 14:03:51 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE lietotajs_id =?' at line 1 in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:116
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(116): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 116
+[18-Mar-2026 21:36:49 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'statuss' cannot be null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:79
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(79): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 79
+[18-Mar-2026 22:53:39 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'statuss' cannot be null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php:81
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php(81): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/api/lietotaji-api.php on line 81

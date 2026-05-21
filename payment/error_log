@@ -1,0 +1,195 @@
+[27-Feb-2026 08:49:05 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 08:50:45 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:04:00 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:04:02 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:04:20 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:20:32 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:15 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:37 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:41 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:48 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:48 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:21:49 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:22:04 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Stripe" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php:6
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php on line 6
+[27-Feb-2026 09:23:20 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Util\ApiVersion" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/vendor/stripe/stripe-php/lib/Stripe.php:26
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php(6): Stripe\Stripe::setApiKey()
+#1 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once('/home/grobina1/...')
+#2 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/vendor/stripe/stripe-php/lib/Stripe.php on line 26
+[27-Feb-2026 09:23:20 Europe/Riga] PHP Fatal error:  Uncaught Error: Class "Stripe\Util\ApiVersion" not found in /home/grobina1/public_html/2023/cecotkins/it-support-7471/vendor/stripe/stripe-php/lib/Stripe.php:26
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/config.php(6): Stripe\Stripe::setApiKey()
+#1 /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/checkout.php(2): require_once('/home/grobina1/...')
+#2 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/vendor/stripe/stripe-php/lib/Stripe.php on line 26
+[27-Feb-2026 09:32:09 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined method Stripe\Checkout\Session::retrive() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 6
+[27-Feb-2026 09:34:41 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined method Stripe\Checkout\Session::retrive() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 7
+[27-Feb-2026 09:34:41 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined method Stripe\Checkout\Session::retrive() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 7
+[27-Feb-2026 09:36:59 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined method Stripe\Checkout\Session::retrive() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 7
+[27-Feb-2026 09:38:16 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to undefined method Stripe\Checkout\Session::retrive() in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 7
+[27-Feb-2026 09:39:35 Europe/Riga] PHP Warning:  Undefined variable $customer_details in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 8
+[27-Feb-2026 09:39:35 Europe/Riga] Stripe Notice: Undefined property of Stripe\Checkout\Session instance: 
+[27-Feb-2026 09:39:35 Europe/Riga] PHP Warning:  Attempt to read property "email" on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 8
+[27-Feb-2026 10:46:53 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 5
+[27-Feb-2026 10:46:53 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 5
+[27-Feb-2026 10:47:16 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:16 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:17 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:18 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:19 Europe/Riga] PHP Warning:  require(database/db_config.php): Failed to open stream: No such file or directory in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:47:19 Europe/Riga] PHP Fatal error:  Uncaught Error: Failed opening required 'database/db_config.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 4
+[27-Feb-2026 10:52:22 Europe/Riga] PHP Warning:  Undefined variable $savienojums in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[27-Feb-2026 10:52:22 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[27-Feb-2026 10:54:41 Europe/Riga] PHP Warning:  Undefined variable $savienojums in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[27-Feb-2026 10:54:41 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[02-Mar-2026 23:17:53 Europe/Riga] PHP Warning:  Undefined variable $savienojums in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[02-Mar-2026 23:17:53 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 26
+[02-Mar-2026 23:24:02 Europe/Riga] PHP Warning:  Undefined variable $savienojums in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 16
+[02-Mar-2026 23:24:02 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/payment/success.php on line 16

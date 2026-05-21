@@ -1,0 +1,104 @@
+[03-Mar-2026 13:59:58 Europe/Riga] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'statuss' in 'SELECT' in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/login-function.php:9
+Stack trace:
+#0 /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/login-function.php(9): mysqli->prepare()
+#1 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/login-function.php on line 9
+[11-Mar-2026 13:38:03 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:39:52 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:39:54 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:39:54 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:45:14 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:48:09 Europe/Riga] PHP Warning:  Undefined variable $savienojums in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 4
+[11-Mar-2026 13:48:09 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 4
+[11-Mar-2026 13:48:39 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:48:54 Europe/Riga] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:52:15 Europe/Riga] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:52:16 Europe/Riga] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:53:55 Europe/Riga] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:54:54 Europe/Riga] PHP Warning:  Undefined array key "lietotajvards" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:54:54 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 14
+[11-Mar-2026 13:54:55 Europe/Riga] PHP Warning:  Undefined array key "lietotajvards" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:54:55 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 14
+[11-Mar-2026 13:55:11 Europe/Riga] PHP Fatal error:  Uncaught Error: Cannot use object of type mysqli_result as array in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 13
+[11-Mar-2026 13:59:24 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 13:59:38 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:04:43 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:06:25 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:06:51 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:07:05 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:07:06 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:07:24 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:07:24 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:08:08 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:11:16 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:11:30 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:11:32 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:15:41 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:15:43 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:16:16 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:16:28 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:17:34 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:17:34 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:18:46 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:19:10 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:19:15 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:19:32 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:19:38 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:20:43 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:21:08 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:23:39 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[11-Mar-2026 14:23:57 Europe/Riga] PHP Warning:  Undefined array key "loma" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 9
+[18-Mar-2026 12:15:58 Europe/Riga] PHP Warning:  Undefined global variable $_SESSION in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 39
+[18-Mar-2026 12:15:58 Europe/Riga] PHP Warning:  Trying to access array offset on value of type null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 39
+[18-Mar-2026 12:15:58 Europe/Riga] PHP Warning:  Undefined variable $mana_loma in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 40
+[18-Mar-2026 12:17:47 Europe/Riga] PHP Warning:  Undefined global variable $_SESSION in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 39
+[18-Mar-2026 12:17:47 Europe/Riga] PHP Warning:  Trying to access array offset on value of type null in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 39
+[18-Mar-2026 12:17:47 Europe/Riga] PHP Warning:  Undefined variable $mana_loma in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/index.php on line 40
+[02-Apr-2026 15:05:53 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:06:37 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:06:52 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:08:15 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:09:03 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:09:11 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:12:01 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:12:05 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:12:28 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:12:42 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:12:59 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:13:33 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:13:52 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:28 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:50 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:51 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:53 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:53 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:15:55 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:14 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:15 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:18 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:19 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:20 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:20 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:20 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
+[02-Apr-2026 15:16:25 Europe/Riga] PHP Warning:  Undefined array key "loma_GSHT" in /home/grobina1/public_html/2023/cecotkins/it-support-7471/admin/lietotaji.php on line 4
